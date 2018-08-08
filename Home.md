@@ -9,6 +9,7 @@
 - T-Coffee
 - MUSCLE 
 - Multalin
+- [EBI recommended](https://www.ebi.ac.uk/Tools/msa/)
 
 ### Tutorials
 
