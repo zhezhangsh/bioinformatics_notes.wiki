@@ -13,5 +13,5 @@
 ### Tutorials
 
 - [HT Sequence Analysis with R and Bioconductor](http://manuals.bioinformatics.ucr.edu/home/ht-seq)
-- [MultipleAlignment Objects(R/Bioconductor)](http://bioconductor.org/packages/release/bioc/vignettes/Biostrings/inst/doc/MultipleAlignments.pdf)
+- [MultipleAlignment Objects (Biostrings package)](http://bioconductor.org/packages/release/bioc/vignettes/Biostrings/inst/doc/MultipleAlignments.pdf)
 
